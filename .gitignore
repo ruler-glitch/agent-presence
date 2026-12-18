@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 本地测试夹具 / 快照状态
+_s/
+_test/
+_test2/
+.presence-hook-state.json
+.presence-hook-debug.log
+
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+*.vsix
+node_modules/

@@ -1,0 +1,12 @@
+{
+  "viewName": "Presence",
+  "cmdClear": "Agent Presence: Clear Position Highlights",
+  "cmdShow": "Agent Presence: Jump to the Agent's Current Position",
+  "cmdExport": "Agent Presence: Export Trace Ledger (JSON)",
+  "cmdRollback": "Agent Presence: Roll Back (pick a write trace and go back to before it)",
+  "cfgPort": "Local HTTP listening port (127.0.0.1 only)",
+  "cfgAutoOpen": "Open the file and scroll to the reported line automatically",
+  "cfgPreserveFocus": "true = do not steal editor focus (highlight only); false = focus the editor",
+  "cfgDefaultAgentName": "Name used for reports that omit `agent` (shown as \"name (unknown)\" in the panel)",
+  "cfgAgentAliases": "Display-name map (display only; records keep the original name), e.g. {\"Hermes\":\"H\"}"
+}

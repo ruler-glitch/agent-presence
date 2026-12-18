@@ -1,0 +1,12 @@
+{
+  "viewName": "留痕",
+  "cmdClear": "Agent Presence: 清除位置高亮",
+  "cmdShow": "Agent Presence: 跳到 Agent 当前位置",
+  "cmdExport": "Agent Presence: 导出记录池 (JSON)",
+  "cmdRollback": "Agent Presence: 回滚（选一条写留痕 → 回到它之前）",
+  "cfgPort": "本地 HTTP 监听端口（仅 127.0.0.1）",
+  "cfgAutoOpen": "收到位置后自动打开对应文件并滚动到该行",
+  "cfgPreserveFocus": "true = 不抢编辑器焦点（只看高亮）；false = 把焦点切到编辑器",
+  "cfgDefaultAgentName": "未带 agent 名的上报记成这个名字（面板显示为 名字 (unknown)）；想怎么叫就怎么叫",
+  "cfgAgentAliases": "显示名映射（只改显示、不改记录里的原名），如 {\"Hermes\":\"小赫\"}"
+}

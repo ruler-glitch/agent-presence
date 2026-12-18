@@ -1,0 +1,106 @@
+{
+  "name": "agent-presence",
+  "displayName": "Agent Presence · 留痕",
+  "description": "See where AI agents work in your editor: local HTTP {file, line} reports open & scroll to the line, colour highlight per agent, turn-grouped trace ledger, snapshots & rollback, JSON/Markdown export.",
+  "version": "0.6.0",
+  "publisher": "youche",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "agentPresence",
+          "title": "Agent Presence",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "agentPresence": [
+        {
+          "type": "webview",
+          "id": "agentPresence.view",
+          "name": "%viewName%"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "agentPresence.clear",
+        "title": "%cmdClear%"
+      },
+      {
+        "command": "agentPresence.show",
+        "title": "%cmdShow%"
+      },
+      {
+        "command": "agentPresence.export",
+        "title": "%cmdExport%"
+      },
+      {
+        "command": "agentPresence.rollback",
+        "title": "%cmdRollback%"
+      }
+    ],
+    "configuration": {
+      "title": "Agent Presence",
+      "properties": {
+        "agentPresence.port": {
+          "type": "number",
+          "default": 8793,
+          "description": "%cfgPort%"
+        },
+        "agentPresence.autoOpen": {
+          "type": "boolean",
+          "default": true,
+          "description": "%cfgAutoOpen%"
+        },
+        "agentPresence.preserveFocus": {
+          "type": "boolean",
+          "default": false,
+          "description": "%cfgPreserveFocus%"
+        },
+        "agentPresence.defaultAgentName": {
+          "type": "string",
+          "default": "Your Agent",
+          "description": "%cfgDefaultAgentName%"
+        },
+        "agentPresence.agentAliases": {
+          "type": "object",
+          "default": {},
+          "description": "%cfgAgentAliases%"
+        }
+      }
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ruler-glitch/agent-presence.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ruler-glitch/agent-presence/issues"
+  },
+  "homepage": "https://github.com/ruler-glitch/agent-presence#readme",
+  "keywords": [
+    "agent",
+    "agents",
+    "presence",
+    "trace",
+    "rollback",
+    "hooks",
+    "claude-code",
+    "ai",
+    "ide"
+  ]
+}

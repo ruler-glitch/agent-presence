@@ -1,0 +1,13 @@
+# 不打进 vsix 的东西（手动复制安装不受影响）
+.gitignore
+.vscode/**
+.vscodeignore
+docs/**
+shots/**
+tests/**
+_s/**
+_test*/
+__pycache__/**
+*.pyc
+*.vsix
+*.presence-bak.*
