@@ -2,7 +2,7 @@
   "name": "agent-presence",
   "displayName": "Agent Presence · 留痕",
   "description": "See where AI agents work in your editor: local HTTP {file, line} reports open & scroll to the line, colour highlight per agent, turn-grouped trace ledger, snapshots & rollback, JSON/Markdown export.",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "publisher": "youche",
   "engines": {
     "vscode": "^1.80.0"

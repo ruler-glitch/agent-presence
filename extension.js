@@ -17,7 +17,7 @@ const os = require("os");
 const IS_ZH = String((vscode.env && vscode.env.language) || "en").toLowerCase().startsWith("zh");
 function t(en, zh) { return IS_ZH ? zh : en; }
 
-const VERSION = "0.6.0";
+const VERSION = "0.6.1";
 const PALETTE = ["#66C4FF", "#F2B441", "#57DF9B", "#FF6B5E", "#B58CFF", "#FF8AC7", "#7CE3E1", "#E8E2D2"];
 const MAX_RECORDS = 3000;
 const AFTER_DELAY_MS = 1500;
